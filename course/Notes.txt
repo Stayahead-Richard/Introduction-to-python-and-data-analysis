@@ -1,0 +1,98 @@
+Introduction to Python and Data Analysis
+========================================
+
+GitHub link		https://github.com/stayahead-training/introduction-to-python-and-data-analysis
+
+VM gateway		https://arp.stayahead.com/rgw4/
+	Username	PYPDAI	
+	Password	GoatTank12
+
+VM Allocations	
+	Lee 		vc4-4014
+	Richard		vc4-4015
+
+VM username		user1	
+VM password		GoatTank12
+
+Timings
+	Start	09.30
+	Breaks	11.00, 15.00 for 15-20 mins
+	Lunch	12.30-13.30
+	Finish	16.30
+	
+Development tools
+	VScode				Python programming
+	Jupyter notebooks	dealing with the Pandas library
+
+Alternative development tools 
+	PyCharm				integrated development environment (IDE) that's Python-specific
+						includes Jupyter notebooks
+	Python REPL			interactive Python environment
+						Read-Evaluate-Print-Loop, a general term for an interactive command line
+						many languages include a REPL 
+						they are useful for experimenting with the language
+
+Useful Linux/Unix commands 
+	pwd		what directory is this?
+	ls		lists the directory contents
+	cd		change directory (no arguments navigates to user home directory)
+	
+Useful Linux VM directories
+	/home/user1				user1 home directory, aliased in the file navigator as "Home"
+	/home/user1/course		course files directory
+	/home/user1/Desktop		desktop directory
+	/home/user1/Downloads	downloads directory
+
+About Python
+	Named after Monty Python 
+	Developed by Guido van Rossum
+	General purpose programming language
+	Designed to have a low bar to entry
+	This made it popular in education then subsequently academia
+	Primarily used for scripting, automation, AI and data science
+	Probably the most popular programming language currently
+	We can execute Python in one of two modes:
+		1.	REPL mode 	invoked by "python3" or "py" at the command prompt
+		2.	Scripy mode	invoked by python3 script_name.py 
+	Object-oriented (everything in Python is an object)
+		an object is a memory are that combines data and functions that use that data 
+		an object is defined by a class - a program that defines variables and functions 
+	Dynamically typed - we don't specify what sort of data we want to store in a variable in advance
+	Concise syntax
+	Python code doesn't have to be explicitly compiled 
+		it is automatically compiled into a intermediate "bytecode" which is interpreted by the Python environment
+	The default implementation of Python is called CPython
+		this implementation lets us run our source code directly without explicit compilation
+		the compiled bytecode is the run automatically
+	
+Programming fundamentals
+	programs run in the following ways:
+		sequence	instructions run one after another
+		conditions	a set of instructions (code block) run if a test is true (or false)
+		iterations	a set of instructions run rpeatedly while a test is true (or false)
+		functions	a set of instructions run when called by name
+
+Installing external modules and libraries
+	A library is a collection of related modules
+	Installation is best achieved using a package manager
+	Package managers install software and discover and install dependencies
+	They resolve potential conflicts with missing libraries and library versions
+	The default package manager for Python is called "pip"
+	Virtual environments sandbox libraries to isolate them from sensitive code 
+
+Required tooling
+	Jupyter is a project that develops tools for coding with a focus on Python
+	Jupyter Notebook is a web application for writing, documenting and sharing code
+	Pandas is a package for data engineering and analysis 
+	Installation:
+		pip install notebook
+		pip install pandas
+		pip install openpyxl
+		pip install matplotlib
+	Launching:
+		jupyter notebook
+		this displays a message that includes a URL
+			http://localhost:8888/tree?token=262a67fd385eb42337da24a89e1da136c008a1aef0c462de
+		this is the password, so we copy the entire URL into VScode when prompted
+		the prompting happens when we try to run a cell with code 
+	
