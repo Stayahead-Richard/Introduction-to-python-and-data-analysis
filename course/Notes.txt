@@ -1,19 +1,6 @@
 Introduction to Python and Data Analysis
 ========================================
 
-GitHub link		https://github.com/stayahead-training/introduction-to-python-and-data-analysis
-
-VM gateway		https://arp.stayahead.com/rgw4/
-	Username	PYPDAI	
-	Password	GoatTank12
-
-VM Allocations	
-	Lee 		vc4-4014
-	Richard		vc4-4015
-
-VM username		user1	
-VM password		GoatTank12
-
 Timings
 	Start	09.30
 	Breaks	11.00, 15.00 for 15-20 mins
